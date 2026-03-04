@@ -1,0 +1,19 @@
+.box{
+    padding: 10px;
+    width: 300px;
+    border: 1px solid  black;
+    height: 500px; 
+    text-align: center;
+    overflow:hidden;
+    
+}
+.image{
+    width: 300px;
+    height: 250px;
+}
+.btn{
+    background-color: black;
+    color:white;
+    padding: 5px;
+    border-radius: 10%;
+}
